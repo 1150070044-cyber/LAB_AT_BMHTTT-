@@ -3,6 +3,7 @@
 **Họ tên:** Nguyễn Quang Tiến  
 **MSSV:** 1150070044  
 **Môn học:** An toàn và bảo mật hệ thống thông tin
+**lớp :** 11_TTMT
 
 ## Nội dung thực hành
 - Bài 5.1: Hàm băm MD5.
